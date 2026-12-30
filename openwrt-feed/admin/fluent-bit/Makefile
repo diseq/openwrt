@@ -2,7 +2,7 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=fluent-bit
 PKG_VERSION:=5.2.0
-PKG_RELEASE:=3
+PKG_RELEASE:=4
 
 PKG_SOURCE_URL:=https://github.com/fluent/fluent-bit/archive/refs/tags/
 PKG_SOURCE:=v$(PKG_VERSION).tar.gz
@@ -42,7 +42,7 @@ CMAKE_OPTIONS+= \
 	-DFLB_CHUNK_TRACE=No \
 	-DFLB_BACKTRACE=No \
 	-DFLB_WASM=No \
-	-DFLB_LUAJIT=No \
+	-DFLB_LUAJIT=Yes \
 	-DFLB_USE_SIMDUTF=No \
 	-DFLB_UNICODE_ENCODER=No \
 	-DFLB_USE_RIPSER=No \
