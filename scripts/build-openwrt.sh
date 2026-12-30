@@ -45,7 +45,7 @@ need_cmd() {
 }
 
 OPENWRT_VERSION="${OPENWRT_VERSION:-25.12.3}"
-OPENWRT_BASE_URL="${OPENWRT_BASE_URL:-https://archive.openwrt.org/releases}"
+OPENWRT_BASE_URL="${OPENWRT_BASE_URL:-https://downloads.openwrt.org/releases}"
 
 BOARD=""
 ARCH=""
